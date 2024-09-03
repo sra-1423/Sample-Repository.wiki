@@ -3,6 +3,11 @@ Welcome to the Sample-Repository wiki!
 
 ![image](https://github.com/sra-1423/Sample-Repository/blob/main/44fb259d9372fea3988aa56a720ca996.jpg?raw=true)
 
+# Table of Contents
+1. [Sample Table](##Sample-Table)
+2. [Writing Sample 1](###Writing-Sample-1)
+3. [Writing Sample 2](###Writing-Sample-2)
+
 ## Sample Table
 |Subject|Description|Status|Date|
 ---|---|---|---
@@ -10,9 +15,10 @@ Welcome to the Sample-Repository wiki!
 |XML|XML: DOM|in progress|N/A|
 |HTML|HTML Basics|done|08/25|
 
-## Heading 2
-### Heading 3
-#### Heading 4
-##### Heading 5
+### Writing Sample 1
+Insert text here.
+### Writing Sample 2
+Insert text here.
+
 
 
