@@ -23,11 +23,8 @@ Insert text here.
 Insert text here.
 
 ## Sample Video
-`<div align="left">`
-     `<a href="https://www.youtube.com/watch?v=zMLchQfPo4U">`
-         `<img src="https://img.youtube.com/vi/zMLchQfPo4U/o.jpg"style="width:100%;">`
-     `<a/>`
-`</div>`
+![Leanr XML in 2 hours](https://img.youtube.com/vi/zMLchQfPo4U/0.jpg)
+
 Video: [Learn XML in 2 hours](https://www.youtube.com/watch?v=zMLchQfPo4U)
 
 # Resources
