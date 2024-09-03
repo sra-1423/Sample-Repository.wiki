@@ -7,6 +7,7 @@ Welcome to the Sample-Repository wiki!
 1. [Sample Table](#Sample-Table)
 2. [Writing Sample 1](#Writing-Sample-1)
 3. [Writing Sample 2](#Writing-Sample-2)
+4. [Resources](#Resources)
 
 ## Sample Table
 |Subject|Description|Status|Date|
@@ -15,10 +16,16 @@ Welcome to the Sample-Repository wiki!
 |XML|XML: DOM|in progress|N/A|
 |HTML|HTML Basics|done|08/25|
 
-### Writing Sample 1
+## Writing Sample 1
 Insert text here.
-### Writing Sample 2
+## Writing Sample 2
 Insert text here.
+
+# Resources
+|Topic|Link|
+---|---
+|API Documentation|Link|
+|XML|Link|
 
 
 
