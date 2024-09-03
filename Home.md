@@ -1,5 +1,6 @@
 # Heading 1
 Welcome to the Sample-Repository wiki!
+![image](desktop-wallpaper-howl-s-moving-castle-sophie-s-flower-field-anime-flower-field-scenery.jpg)
 ## Heading 2
 ### Heading 3
 #### Heading 4
