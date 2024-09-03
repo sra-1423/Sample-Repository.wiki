@@ -4,9 +4,9 @@ Welcome to the Sample-Repository wiki!
 ![image](https://github.com/sra-1423/Sample-Repository/blob/main/44fb259d9372fea3988aa56a720ca996.jpg?raw=true)
 
 # Table of Contents
-1. [Sample Table](##Sample-Table)
-2. [Writing Sample 1](###Writing-Sample-1)
-3. [Writing Sample 2](###Writing-Sample-2)
+1. [Sample Table](#Sample-Table)
+2. [Writing Sample 1](#Writing-Sample-1)
+3. [Writing Sample 2](#Writing-Sample-2)
 
 ## Sample Table
 |Subject|Description|Status|Date|
