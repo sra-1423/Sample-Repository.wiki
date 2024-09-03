@@ -1,4 +1,4 @@
-# Heading 1
+# Landing Page
 Welcome to the Sample-Repository wiki!
 
 ![image](https://github.com/sra-1423/Sample-Repository/blob/main/desktop-wallpaper-howl-s-moving-castle-sophie-s-flower-field-anime-flower-field-scenery.jpg?raw=true)
