@@ -25,10 +25,10 @@ Insert text here.
 ## Sample Video
 <div align="left">
      <a href="https://www.youtube.com/watch?v=zMLchQfPo4U">
-         <img src="https://img.youtube/vi/zMLchQfPo4U/0.jpg"style="width:100%;">
+         <img src="https://img.youtube.com/vi/zMLchQfPo4U/o.jpg"style="width:100%;">
      <a/>
 </div>
-[Learn XML in 2 hours](https://youtu.be/zMLchQfPo4U?t=2)
+[Learn XML in 2 hours](https://www.youtube.com/watch?v=zMLchQfPo4U)
 
 # Resources
 |Topic|Link|
