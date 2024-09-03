@@ -7,7 +7,8 @@ Welcome to the Sample-Repository wiki!
 1. [Sample Table](#Sample-Table)
 2. [Writing Sample 1](#Writing-Sample-1)
 3. [Writing Sample 2](#Writing-Sample-2)
-4. [Resources](#Resources)
+4. [Sample Video](#Sample-Video)
+5. [Resources](#Resources)
 
 ## Sample Table
 |Subject|Description|Status|Date|
@@ -20,6 +21,14 @@ Welcome to the Sample-Repository wiki!
 Insert text here.
 ## Writing Sample 2
 Insert text here.
+
+## Sample Video
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=zMLchQfPo4U">
+         <img src="https://img.youtube/vi/zMLchQfPo4U/0.jpg"style="width:100%;">
+     <a/>
+</div>
+[Learn XML in 2 hours](https://youtu.be/zMLchQfPo4U?t=2)
 
 # Resources
 |Topic|Link|
